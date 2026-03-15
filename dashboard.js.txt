@@ -1,0 +1,23 @@
+const ctx = document.getElementById('liquidityChart');
+
+new Chart(ctx,{
+
+type:'line',
+
+data:{
+
+labels:["Mon","Tue","Wed","Thu","Fri"],
+
+datasets:[{
+
+label:"Global Liquidity",
+
+data:[80,85,83,90,95],
+
+borderColor:"#00ff9c"
+
+}]
+
+}
+
+});

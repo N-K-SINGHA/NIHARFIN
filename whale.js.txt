@@ -1,0 +1,29 @@
+const apiKey = "YOUR_WHALE_ALERT_KEY";
+
+async function loadWhales(){
+
+let url = `https://api.whale-alert.io/v1/transactions?api_key=${apiKey}&min_value=1000000`;
+
+let response = await fetch(url);
+
+let data = await response.json();
+
+let feed = document.getElementById("whaleFeed");
+
+feed.innerHTML = "";
+
+data.transactions.forEach(tx=>{
+
+let li = document.createElement("li");
+
+li.innerText = `${tx.blockchain.toUpperCase()} $${tx.amount_usd} → ${tx.to.owner_type}`;
+
+feed.appendChild(li);
+
+});
+
+}
+
+loadWhales();
+
+setInterval(loadWhales,60000);

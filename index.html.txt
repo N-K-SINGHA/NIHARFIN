@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>NIHARFINANCIAL TRACKER</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+
+<script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+
+<link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>NIHARFINANCIAL TERMINAL</h1>
+<p>Global Liquidity Intelligence System</p>
+
+</header>
+
+<div class="grid">
+
+<div class="panel">
+
+<h3>Global Liquidity Index</h3>
+<canvas id="liquidityChart"></canvas>
+
+</div>
+
+<div class="panel">
+
+<h3>Crypto Whale Transactions</h3>
+<ul id="whaleFeed"></ul>
+
+</div>
+
+<div class="panel">
+
+<h3>Capital Flow Heatmap</h3>
+<div id="heatmap"></div>
+
+</div>
+
+<div class="panel">
+
+<h3>3D Global Liquidity Map</h3>
+<div id="globe"></div>
+
+</div>
+
+</div>
+
+<script src="dashboard.js"></script>
+<script src="whale.js"></script>
+<script src="heatmap.js"></script>
+<script src="globe.js"></script>
+
+</body>
+
+</html>
